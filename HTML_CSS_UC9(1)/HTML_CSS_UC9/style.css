@@ -1,0 +1,112 @@
+/* 1. Configurações gerais */
+body {
+    background-color: #F5F5F5;
+    color: #333;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* 2. Cabeçalho (Empilhado e Centralizado) */
+.cabecalho {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 2px solid #3776ab;
+    margin-bottom: 30px;
+}
+
+.cabecalho img {
+    width: 80px;
+    height: auto;
+    border: none; /* Remove a borda preta solicitada */
+    background-color: transparent;
+}
+
+/* 3. Container Principal (Layout em Colunas) */
+.container-principal {
+    display: flex;
+    width: 100%;
+    gap: 30px;
+    align-items: flex-start;
+    position: relative;
+    padding-bottom: 60px;
+}
+
+/* Coluna da Esquerda (70%) */
+.coluna-texto {
+    flex: 70%;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Coluna da Direita (30%) */
+.coluna-lateral {
+    flex: 30%;
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #3776ab;
+    text-align: center;
+}
+
+.coluna-lateral img {
+    width: 100%; /* A imagem se ajusta à largura da coluna */
+    max-width: 220px;
+    border: 5px solid #b45405af; /* Mantém a borda apenas aqui */
+    border-radius: 8px;
+}
+
+/* 4. Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #DCDCDC;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    background-color: #f9f9f9;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background-color: #3776ab;
+    color: #fff;
+    border-radius: 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 0.9em;
+}
+
+.direito{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 13px;
+}
+
+button{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: black;
+    /*background-color: #333;*/
+    transition: all 0.3s ease;
+}
+button:hover{
+    transform: translateY(-5px);
+    box-shadow: 0.10px 20px rgba(55, 118, 171, 0.6);
+}

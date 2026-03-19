@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <title>Document</title>
+
+        <style>
+        header{
+    background-color: transparent;
+    font-size: 16px;
+    width: auto;
+    text-align: center;
+    color: rgb(12, 83, 198);
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    background-color: #3776ab;
+    padding: 15px;
+}
+
+.container a{
+    color: white;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    transition: all 0.3 ease;
+}
+
+.container:hover a{
+    background-color: #FFD43B;
+    color: black;
+    padding: 10%;
+    transition: scale(1.05);
+    
+}
+    </style>
+</head>
+<body>
+    <header>
+
+         <ul class="container" style="list-style-type: none;">
+                    <li><a href="atividade1.html">Pesquisa</a></li>
+                    <li><a href="Consulta.html">Consulta</a></li>
+                    <li><a href="Login.html">Login</a></li>
+                    <li><a href="Menu.html">Menu</a></li>
+                    
+                </ul>
+
+    <h1>Efetue seu Cadastro</h1>
+    </header>
+
+    <main>
+    <form action="#" method="post">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" placeholder="Digite o seu nome completo..."><br><br>
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email" placeholder="Digite o seu Email"><br><br>
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha" name="senha" maxlength="12" placeholder="Digite sua senha..."><br><br>
+        <small>Use pelo menos 12 caracteres, incluindo letras e números.</small><br><br>
+        <label for="conSenha">Confirme a senha:</label>
+        <input type="password" id="conSenha" name="conSenha" placeholder="Confirme a senha"><br><br>
+        <input type="submit" value="Cadastrar">
+    </form>
+
+    <button onclick="window.location.href='Menu.html'">Voltar</button>
+    </main>
+    <footer>        
+        ©Todos os direitos reservados a João Pedro.
+    </footer>
+</body>
+</html>

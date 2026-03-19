@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <title>Document</title>
+    <link rel="stylesheet" href="stylePesquisa.css">
+
+    <style>
+        header{
+    background-color: transparent;
+    font-size: 16px;
+    width: auto;
+    text-align: center;
+    color: rgb(12, 83, 198);
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    background-color: #3776ab;
+    padding: 15px;
+}
+
+.container a{
+    color: white;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    transition: all 0.3 ease;
+}
+
+.container:hover a{
+    background-color: #FFD43B;
+    color: black;
+    padding: 10%;
+    transition: scale(1.05);
+    
+}
+
+        body{
+            background-image: url(https://wallpapers.com/images/high/sun-shining-on-minecraft-landscape-5wxxq13a3edgknok.jpg);
+            background-repeat: no-repeat; /* Impede a repetição das árvores */
+            background-size: cover;       /* Estica a imagem para cobrir a tela inteira */
+            background-attachment: fixed;
+        }
+        fieldset.caixa{
+            background-image: url(ender.gif);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            border: 2px solid #3776ab;
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1); /* Sombra leve para dar profundidade */
+        }
+        legend{
+            padding: 0 10px;
+            font-weight: bold;
+            color: #3776ab;;
+        }
+
+    input{
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    input:hover {
+    background-color: #f0f8ff; /* Um tom de azul bem claro, por exemplo */
+    border-color: #3776ab;     /* Muda a borda para a cor do seu cabeçalho */
+    cursor: text;              /* Garante que o cursor indique área de digitação */
+}
+
+    .formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.grupo-entrada{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    color: #c18fde;
+}
+
+.grupo-botoes{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.grupo-botoes button{
+    background-color: #3776ab;
+    color: white;
+    border: none;
+    padding: 15;
+    cursor: pointer;
+    transition: background-color 0.3s ease;;
+}
+
+.grupo-botoes button:hover{
+    background-color: #c70;
+    color: white;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: auto;
+    
+}
+    </style>
+</head>
+<body>
+    <header>
+    <h1>Efetue seu Login</h1>
+
+        <ul class="container" style="list-style-type: none;">
+                    <li><a href="atividade1.html">Pesquisa</a></li>
+                    <li><a href="calculadora.html">Calculadora</a></li>
+                    <li><a href="Consulta.html">Consulta</a></li>
+                    <li><a href="Menu.html">Menu</a></li>
+                </ul>
+
+
+    </header>
+    
+    <main class="containerLogin">
+        <form action="#" method="post" class="formulario">
+            <fieldset class="caixa">
+                <legend>Dados de acesso</legend>
+            <div class="grupo-entrada">
+                <label for="email">Email: </label>
+                <input type="email" id="email" placeholder="Digite seu email...">
+            </div>
+
+            <div class="grupo-entrada">
+                <label for="senha">Senha: </label>
+                <input type="senha" id="senha" name="senha" maxlength="12" placeholder="Digite a sua senha...">
+            </div>
+
+            <audio id="somClique">
+                <source src="banido.mp3" type="audio/mpeg">
+            </audio>
+
+            <audio id="loboSolitario">
+                <source src="nossa-estourado.mp3" type="audio/mpeg">
+            </audio>
+
+            <div class="grupo-botoes">
+                <button type="button" onclick="tocarLobo()">Enviar</button>
+                <button type="button" onclick="tocarSom()">Cancelar</button>
+                <button type="button" onclick="window.location.href='Menu.html'">Voltar</button>
+            </div>
+
+        </form>
+
+
+    </main>
+
+    <footer>
+                ©Todos os direitos reservados a João Pedro.
+    </footer>
+
+    <script src="som.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Usuários</title>
+    <link rel="stylesheet" href="stylePesquisa.css">
+
+     <style>
+        header{
+    background-color: transparent;
+    font-size: 16px;
+    width: auto;
+    text-align: center;
+    color: rgb(12, 83, 198);
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    background-color: #3776ab;
+    padding: 15px;
+}
+
+.container a{
+    color: white;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    transition: all 0.3 ease;
+}
+
+.container:hover a{
+    background-color: #FFD43B;
+    color: black;
+    padding: 10%;
+    transition: scale(1.05);
+    
+}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Tela de Consulta de Usuários</h1>
+        <ul class="container" style="list-style-type: none;">
+                    <li><a href="atividade1.html">Pesquisa</a></li>
+                    <li><a href="calculadora.html">Calculadora</a></li>
+                    <li><a href="Login.html">Login</a></li>
+                    <li><a href="Menu.html">Menu</a></li>
+                    
+                </ul>
+    </header>
+    <main>
+        <figure>
+            <table border="2">
+                <tr>
+                    <th>ID</th>
+                    <th>Nome</th>
+                    <th>Email</th>
+                    <th>Senha</th>
+                    <th>Ações</th>
+                </tr>
+                <tr>
+                    <td><input type="text" size="3"></td>
+                    <td><input type="text" size=></td>
+                    <td><input type="text"></td>
+                    <td><input type="text"></td>
+                    <td><input type="text"></td>
+                </tr>
+            </table>
+        </figure>
+        <button onclick="window.location.href='Menu.html'">Voltar</button>
+
+        
+    </main>
+    <footer>©Todos os direitos reservados a João Pedro.</footer>
+</body>
+</html>

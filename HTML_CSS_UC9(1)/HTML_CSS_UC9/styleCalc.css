@@ -1,0 +1,96 @@
+body {
+    background-color: #eeeeee;
+    color: #333;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    
+}
+
+
+
+table{
+    background-color: #2e3c5a;
+    border-radius: 10px;
+    padding: 15px;
+    border: none;
+    
+}
+
+/*Configuração do corpo da página para ocupar a tela toda*/
+body{
+    margin: 0; /*Remove margens padrão que podem gerar barras de rolagem*/
+    min-height: 100vh; /*Garante que o corpo tenha o tamamnho da tela inteira*/
+    display: flex;
+    flex-direction: column;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    
+}
+
+
+
+td{
+    background-color: transparent;
+    
+}
+
+#display{
+    background-color: /*#79826a*/#434ffd;
+    font-size: 24px;
+    height: none;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    color: #333;
+    
+}
+
+.botao{
+    background-color: #f7f8fa; /* Define a base cromática cinza */
+    color: #2851a1;
+    font-size: 18px; /* Calibra a proporção dos números */
+    font-weight: bold; /* Adiciona espessura à fonte (negrito) */
+    border: none; /* Remove o contorno padrão do navegador */
+    border-radius: 5px; /* Mantém a simetria com os demais elementos */
+    cursor: pointer; /* Modifica o cursor do sistema para indicar uma área clicável */
+    transition: background-color 0.2 ease; /* Define uma interpolação de 0.2 segundos para animações */
+    
+}
+
+
+#btnVoltar{
+    align-self: flex-start;
+    margin: 20px;
+}
+
+.naoNum{
+    color: #ff0202;
+    
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 5px;
+}
+
+/* Intercepta o cursor do mouse sobrepondo o elemento */
+.naoNum:hover{
+    background-color: #c70; /*Variação tonal escurecido para interação do botão de igual.*/
+    color: #f5f0f4;
+}
+
+.botao:hover{
+    background-color: grey;
+    color: #f5f0f4;;
+}
+
+#display:hover{
+    background-color: #6b4f68;
+    color: #f5f0f4;
+}
+
+table:hover{
+    background-color: #fcdcf5;
+}

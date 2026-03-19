@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arquitetura de Domínío</title>
+    <link rel="stylesheet" href="stylePesquisa.css">
+
+    <style>
+        header{
+    background-color: transparent;
+    font-size: 16px;
+    width: auto;
+    text-align: center;
+    color: rgb(12, 83, 198);
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    background-color: #3776ab;
+    padding: 15px;
+}
+
+.container a{
+    color: white;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    transition: all 0.3 ease;
+}
+
+.container:hover a{
+    background-color: #FFD43B;
+    color: black;
+    padding: 10%;
+    transition: scale(1.05);
+    
+}
+    </style>
+</head>
+<body>
+
+    
+
+    <header>
+    <h1>A Essência da Clean Architecture: Construindo Sistemas Resilientes</h1>
+
+            
+                <ul class="container" style="list-style-type: none;">
+                    <li><a href="Cadastro.html">Cadastro</a></li>
+                    <li><a href="Consulta.html">Consulta</a></li>
+                    <li><a href="Login.html">Login</a></li>
+                    <li><a href="Menu.html">Menu</a></li>
+                </ul>
+    
+
+    </header>
+
+
+    <aside class="colunaImagem">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/27/Robert_C._Martin_surrounded_by_computers.jpg" 
+    class="foto-autor" alt="Retrato de Robert C. Martin (Uncle Bob), autor e criador do Clean Architecture">    </aside>
+    
+    
+    <section class="texto">
+    <p>Retrato de Robert C. Martin (Uncle Bob), autor e criador do Clean Architecture.</p>
+
+    <p>A <a href="https://blog.cleancoder.com/" target="_blank">clean Architecture </a>não é apenas um padrão de design, mas uma filosofia de engenharia de software que prioriza a sustentabilidade e a testabilidade do código.
+        Proposta por Robert C. Martin, essa abordagem busca isolar as regras de negócio de detalhes técnicos que mudam frequentemente, como bancos de dados, frameworks web e ferramentas de terceiros.
+        O objetivo final é criar um sistema que seja independente de interfaces externas e fácil de manter ao longo dos anos.
+    </p>
+        <blockquote>
+            "A arquitetura representa as decisões de design significativas que moldam um sistema." - Robert C. Martin
+        </blockquote>
+    <h2>O Coração do Sistema: A Regra de Dependẽncia</h2>
+    <p>
+        O principio fundamental da Arquitetura Limpa é a <strong>Regra de Dependência</strong>, que dita que as dependẽncias de código devem sempre apontar para dentro, em direção aos círculos de maior nível de abstração. Em termos práticos, isso significa que suas entidades e casos de uso não devem conhecer nada sobre seu banco de dados, seu framework de desenvolvimento ou as bibliotecas de interface de usuário.
+        Essa inversão de controle permite que o núcleo de aplicação permaneça puro e focado estritamente nas necessidades do negócio.
+
+    </p>
+    <p>A arquitetura divide-se primariamente em quatro camadas:</p>
+    <ul>
+        <li>Entidades</li>
+        <li>Casos de Uso</li>
+        <li>Adaptadores de Interface</li>
+        <li>Frameworks e Driver</li>
+    </ul>
+    <p>
+        Ao desacoplar o núcleo lógico das ferramentas externas, reduzimos drasticamente o custo de manutenção. Se, no futuro, houver a necessidade de migrar de um banco de dados relacional para um NoSQL, ou trocar a tecnologia do front-end, o impacto nas regras de negócio será nulo ou mínimo. O software deixa de ser um emaranhado de dependências e passa a ser uma estrutura modular e adaptável, essencial para sistemas que pretendem escalar.
+    </p>
+
+    <h3>Passos para o Desacoplamento</h3>
+    <ol>
+        <li>Isolar a regra de negócio central.</li>
+        <li>Definir contratos da interface na camada de domínio.</li>
+        <li>Implementar os detalhes tecnólogicos nas camadas externas.</li>
+    </ol>
+    <h3>O valor do Investimento em Longo Prazo</h3>
+    <p>
+        Muitos desenvolvedores questionam se a Clean Architecture não seria um excesso de engenharia para projetos menores. No entanto, a complexidade inicial de criar interfaces e adaptadores é rapidamente compensada pela facilidade de realizar testes (como no uso rigoroso de <abbr title="Test-Driven Development">TDD</abbr>) e pela agilidade na implementação de novas funcionalidades. Em um ecossistema de desenvolvimento ágil, onde os requisitos mudam constantemente, ter uma base sólida e limpa é a única garantia de que o projeto não se tornará um "legado" impossível de gerenciar em poucos meses.
+    </p>
+    
+    <h2>Eficiência Algorítmica e Isolamento</h2>
+    <p>
+        Do ponto de vista analítico, manter a lógica isolada em classes como <code>UsuarioUseCase</code> permite otimizar o processamento interno de forma independente. Refinar um algoritmo para reduzir sua complexidade de tempo de O(n<sup>2</sup>) para O(n log<sub>2</sub> n) torna-se um procedimento seguro, pois o núcleo está blindado contra falhas de infraestrutura.
+    </p>
+
+    <p>
+        A Clean Architecture organiza o software em camadas concêntricas onde a dependência aponta sempre para o centro, protegendo as regras de negócio. No núcleo ficam as Entities e Use Cases, que são totalmente independentes de tecnologias externas como bancos de dados ou frameworks. Isso permite que você troque ferramentas técnicas ou interfaces sem impactar a lógica principal do sistema. A estrutura facilita testes automatizados e garante que o código seja escalável, limpo e de fácil manutenção a longo prazo. É o padrão ideal para separar "o que o sistema faz" de "como ele é entregue tecnicamente". Abaixo segue o video que para melhor entendimento:
+    </p>
+
+    <figure>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/ow8UUjS5vzU?si=yQUiwDyp274l42LS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    </figure>
+
+    </section>
+
+    <button onclick="window.location.href='Menu.html'">Voltar</button>
+
+    <footer>
+    ©2026 Todos os direitos reservados a João Pedro.
+    </footer>
+</body>
+</html>
